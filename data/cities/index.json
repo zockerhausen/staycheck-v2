@@ -4,55 +4,55 @@
   "lat": 52.3731,
   "lon": 4.8925,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 551
+  "generated": "2026-12-03",
+  "hotels": 552
  },
  {
   "slug": "athen",
   "lat": 37.9756,
   "lon": 23.7348,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 504
+  "generated": "2026-12-03",
+  "hotels": 503
  },
  {
   "slug": "auckland",
   "lat": -36.8485,
   "lon": 174.7633,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 212
+  "generated": "2026-12-03",
+  "hotels": 213
  },
  {
   "slug": "bangkok",
   "lat": 13.745,
   "lon": 100.53,
   "radius": 8000,
-  "generated": "2026-11-06",
-  "hotels": 2239
+  "generated": "2026-12-03",
+  "hotels": 2245
  },
  {
   "slug": "barcelona",
   "lat": 41.3826,
   "lon": 2.1771,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 839
+  "generated": "2026-12-03",
+  "hotels": 843
  },
  {
   "slug": "berlin",
   "lat": 52.51,
   "lon": 13.405,
   "radius": 8000,
-  "generated": "2026-11-06",
-  "hotels": 926
+  "generated": "2026-12-03",
+  "hotels": 925
  },
  {
   "slug": "bogota",
   "lat": 4.6097,
   "lon": -74.0817,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 343
  },
  {
@@ -68,7 +68,7 @@
   "lat": -34.6096,
   "lon": -58.3888,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 582
  },
  {
@@ -76,23 +76,23 @@
   "lat": 18.7883,
   "lon": 98.9859,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 1554
+  "generated": "2026-12-03",
+  "hotels": 1559
  },
  {
   "slug": "cusco",
   "lat": -13.5163,
   "lon": -71.9785,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 475
+  "generated": "2026-12-03",
+  "hotels": 476
  },
  {
   "slug": "dublin",
   "lat": 53.3494,
   "lon": -6.2606,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 438
  },
  {
@@ -108,16 +108,16 @@
   "lat": 43.7698,
   "lon": 11.2556,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 607
+  "generated": "2026-12-03",
+  "hotels": 605
  },
  {
   "slug": "hamburg",
   "lat": 53.5502,
   "lon": 10.0013,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 358
+  "generated": "2026-12-03",
+  "hotels": 362
  },
  {
   "slug": "hanoi",
@@ -148,23 +148,23 @@
   "lat": 41.02,
   "lon": 28.975,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 1458
+  "generated": "2026-12-03",
+  "hotels": 1494
  },
  {
   "slug": "kapstadt",
   "lat": -33.9288,
   "lon": 18.4172,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 302
+  "generated": "2026-12-03",
+  "hotels": 303
  },
  {
   "slug": "kopenhagen",
   "lat": 55.6867,
   "lon": 12.5701,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 174
  },
  {
@@ -172,32 +172,32 @@
   "lat": 50.0619,
   "lon": 19.9369,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 533
+  "generated": "2026-12-03",
+  "hotels": 541
  },
  {
   "slug": "kuala-lumpur",
   "lat": 3.1517,
   "lon": 101.6942,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 589
+  "generated": "2026-12-03",
+  "hotels": 592
  },
  {
   "slug": "kyoto",
   "lat": 35.0116,
   "lon": 135.7681,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 983
+  "generated": "2026-12-03",
+  "hotels": 995
  },
  {
   "slug": "lima",
   "lat": -12.0551,
   "lon": -77.0265,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 245
+  "generated": "2026-12-03",
+  "hotels": 242
  },
  {
   "slug": "lissabon",
@@ -212,15 +212,15 @@
   "lat": 46.0511,
   "lon": 14.5058,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 161
+  "generated": "2026-12-03",
+  "hotels": 160
  },
  {
   "slug": "london",
   "lat": 51.5074,
   "lon": -0.1278,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 1377
  },
  {
@@ -228,47 +228,47 @@
   "lat": 40.4168,
   "lon": -3.7035,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 813
+  "generated": "2026-12-03",
+  "hotels": 821
  },
  {
   "slug": "marrakesch",
   "lat": 31.6258,
   "lon": -7.9892,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 859
+  "generated": "2026-12-03",
+  "hotels": 866
  },
  {
   "slug": "medellin",
   "lat": 6.2442,
   "lon": -75.5812,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 263
+  "generated": "2026-12-03",
+  "hotels": 262
  },
  {
   "slug": "melbourne",
   "lat": -37.8142,
   "lon": 144.9632,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 281
+  "generated": "2026-12-03",
+  "hotels": 283
  },
  {
   "slug": "mexiko-stadt",
   "lat": 19.4326,
   "lon": -99.1332,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 316
+  "generated": "2026-12-03",
+  "hotels": 318
  },
  {
   "slug": "muenchen",
   "lat": 48.1371,
   "lon": 11.5754,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 333
  },
  {
@@ -276,15 +276,15 @@
   "lat": 40.8359,
   "lon": 14.2488,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 941
+  "generated": "2026-12-03",
+  "hotels": 935
  },
  {
   "slug": "new-york",
   "lat": 40.7128,
   "lon": -74.006,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 284
  },
  {
@@ -292,16 +292,16 @@
   "lat": 17.0605,
   "lon": -96.7254,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 313
+  "generated": "2026-12-03",
+  "hotels": 312
  },
  {
   "slug": "osaka",
   "lat": 34.6938,
   "lon": 135.5015,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 642
+  "generated": "2026-12-03",
+  "hotels": 645
  },
  {
   "slug": "paris",
@@ -316,7 +316,7 @@
   "lat": 11.57,
   "lon": 104.925,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 385
  },
  {
@@ -324,8 +324,8 @@
   "lat": 7.8848,
   "lon": 98.3892,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 137
+  "generated": "2026-12-03",
+  "hotels": 139
  },
  {
   "slug": "porto",
@@ -348,7 +348,7 @@
   "lat": -22.93,
   "lon": -43.185,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 293
  },
  {
@@ -356,8 +356,8 @@
   "lat": 41.8933,
   "lon": 12.4829,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 1618
+  "generated": "2026-12-03",
+  "hotels": 1639
  },
  {
   "slug": "saigon",
@@ -380,15 +380,15 @@
   "lat": 37.5667,
   "lon": 126.9783,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 433
+  "generated": "2026-12-03",
+  "hotels": 436
  },
  {
   "slug": "sevilla",
   "lat": 37.3886,
   "lon": -5.9953,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 378
  },
  {
@@ -396,23 +396,23 @@
   "lat": 13.3633,
   "lon": 103.8564,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 545
+  "generated": "2026-12-03",
+  "hotels": 550
  },
  {
   "slug": "singapur",
   "lat": 1.2899,
   "lon": 103.8519,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 567
+  "generated": "2026-12-03",
+  "hotels": 566
  },
  {
   "slug": "split",
   "lat": 43.5116,
   "lon": 16.44,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 193
  },
  {
@@ -420,7 +420,7 @@
   "lat": -33.8698,
   "lon": 151.2083,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 297
  },
  {
@@ -428,15 +428,15 @@
   "lat": 25.0375,
   "lon": 121.5637,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 237
+  "generated": "2026-12-03",
+  "hotels": 235
  },
  {
   "slug": "tiflis",
   "lat": 41.6935,
   "lon": 44.8014,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 687
  },
  {
@@ -452,23 +452,23 @@
   "lat": -8.517,
   "lon": 115.2551,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 707
+  "generated": "2026-12-03",
+  "hotels": 710
  },
  {
   "slug": "valencia",
   "lat": 39.4697,
   "lon": -0.3763,
   "radius": 3500,
-  "generated": "2026-11-06",
-  "hotels": 216
+  "generated": "2026-12-03",
+  "hotels": 215
  },
  {
   "slug": "wien",
   "lat": 48.2084,
   "lon": 16.3725,
   "radius": 3500,
-  "generated": "2026-11-06",
+  "generated": "2026-12-03",
   "hotels": 521
  }
 ]
